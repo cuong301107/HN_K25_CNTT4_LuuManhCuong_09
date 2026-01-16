@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: whitesmoke;
+}
+header {
+  text-transform: capitalize;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  background-color: #f44336;
+  color: white;
+  width: 100%;
+  height: auto;
+  padding: 20px;
+}
+nav {
+  margin: 20px;
+}
+ul li {
+  list-style-type: none;
+  display: inline-block;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  margin: 5px;
+}
+ul li a {
+  color: white;
+  text-decoration: none;
+}
+ul li:hover {
+  text-decoration: underline;
+  background-color: rgb(163, 158, 158);
+}
+main {
+  z-index: 1;
+}
+section {
+  width: 90%;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+h2 {
+  color: #f44336;
+  font-size: 30px;
+  padding: 20px;
+  border-bottom: 2px solid orangered;
+  text-transform: capitalize;
+}
+
+.image1 {
+  border: 10px solid black;
+  border-radius: 10px;
+  width: 500px;
+  height: 520px;
+  margin: auto;
+  text-align: center;
+}
+.image1 b {
+  margin-top: 30px;
+}
+.image-1 {
+  width: 480px;
+  height: 480px;
+}
+.content {
+  margin: 20px;
+}
+.page-title {
+  width: 100%;
+  border-left: 3px solid red;
+  background-color: bisque;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.image2 {
+  margin: auto;
+  width: 400px;
+  height: 300px;
+}
+.image-2 {
+  width: 400px;
+  height: 250px;
+}
+table {
+  width: 90%;
+  height: auto;
+  margin: 30px;
+}
+thead {
+  color: white;
+  text-transform: capitalize;
+  background-color: orangered;
+}
+th,
+td {
+  padding: 10px;
+}
+.image3 {
+  width: 400px;
+  height: 300px;
+  border-radius: 20px;
+  margin: 20px auto;
+}
+.image-3 {
+  width: 400px;
+  height: 300px;
+  border-radius: 20px;
+}
+img:hover {
+  transform: scale(1.03);
+  transition: all 0.3s ease;
+}
+ol {
+  margin: 20px;
+}
+.trick {
+  margin-left: 40px;
+  color: red;
+}
+form {
+  margin: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%px;
+  height: auto;
+  background-color: #fff8f8;
+}
+form p {
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+.input {
+  width: 100%;
+  padding: 10px;
+}
+.input:focus {
+  border: 3px solid #d3281c;
+  box-shadow: rgba(195, 41, 41, 0.35) 0px 5px 15px;
+}
+textarea {
+  height: 100px;
+}
+.submit {
+  width: 150px;
+  height: 50px;
+  margin: 20px auto;
+  border: none;
+  border-radius: 5px;
+  background-color: #d3281c;
+}
+.submit a {
+  color: white;
+  text-decoration: none;
+}
+.submit:hover {
+  transform: scale(1.03);
+  transition: all 0.3s ease;
+}
+
+footer {
+  background-color: #202020;
+  text-align: center;
+  width: 100%;
+  height: 150px;
+  padding: 20px;
+}
+footer p {
+  color: white;
+  margin: 30px;
+}
+footer b {
+  color: yellow;
+  margin: 20px;
+}
